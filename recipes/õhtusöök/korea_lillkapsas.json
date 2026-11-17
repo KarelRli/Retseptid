@@ -1,0 +1,29 @@
+{
+    "name": "Korea lillkapsas",
+    "description": "\"Sa üllatad mind jätkuvalt!\"\n\"Ma üllatan iseennastki.\"",
+    "ingredients": [
+        "Lillkapsas",
+        "Jahu",
+        "Küpsetuspulber",
+        "Tärklis",
+        "Vesi",
+        "Sool",
+        "Pipar",
+        "Küüslauk",
+        "Soojakaste",
+        "Äädikas",
+        "Mesi",
+        "Tšilli",
+        "Seesamiseemned"
+    ],
+    "instructions": [
+        "Murra lillkapsast ampsusuurused tükid",
+        "Sega jahu, tärklis, küpsetuspulber, sool ja pipar. (Jahu ja tärklis 1:1, küpsetuspulbrit vähem, umbes supilusikatäis)",
+        "Lisa piisavalt vett, et segu oleks enam-vähem nagu pannkoogitainas",
+        "Vala lillkapsad tainasse ja sega läbi, jälgi et kõik oleks kaetud",
+        "Prae kuldseks",
+        "Samal ajal hakka tegema kastet: prae küüslauk (riivitult seguneb paremini), lisa sojakaste, mesi, äädikas ja tšilli",
+        "Kui lillkapsad on valmis, sega need kastmega kokku ja raputa peale seesamiseemneid"
+    ],
+    "remarks": ["Mullivee kasutamine peaks väidetavalt krõbedust juurde andma", "Peale võib panna ka rohelist sibulat"]
+}

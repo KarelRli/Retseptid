@@ -33,6 +33,12 @@ function renderIngredient(item) {
     `;
 }
 
+function formatDescription(desc, className) {
+    // Convert newlines to <br> and wrap in <p> tags
+    const paragraphs = desc.split(/\n+/).map(p => `<p class="${className}">${escapeHTML(p)}</p>`);
+    return paragraphs.join("");
+}
+
 function renderRecipe(recipe) {
     return `
         <div class="recipe">
@@ -41,7 +47,7 @@ function renderRecipe(recipe) {
                 <span class="chevron" aria-hidden="true"></span>
             </div>
             <div class="recipe-body">
-                ${recipe.description ? `<p class="recipe-description">${recipe.description}</p>` : ""}
+                ${recipe.description ? formatDescription(recipe.description, "recipe-description") : ""}
 
                 <h4>Koostisained</h4>
                 <ul class="ingredients">

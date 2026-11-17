@@ -1,0 +1,22 @@
+{
+    "name": "Tomati-juustu ñoquid",
+    "description": "Üsna kiire ja väga toitev.",
+    "ingredients": [
+        "Ñoquid",
+        "Kirsstomatid",
+        "Mozzarella",
+        "Küüslauk",
+        "Oliiviõli",
+        "Basiilik",
+        "Sool",
+        "Pipar",
+        "Tšilli"
+    ],
+    "instructions": [
+        "Prae ñoquid kuldseks ja pane kõrvale",
+        "Pane küüslauk ja tomatid korraga praadima. Kui tomatid on juba natuke kuuma saanud litsu nad puruks.",
+        "Lisa mozzarella ja sega läbi kui see sulama on hakanud",
+        "Lisa sool, pipar, tšilli ja basiilik"
+    ],
+    "remarks": ["Kui ñoquisid poest ei leia võib need ka enne ise valmis teha.", "Ära tomateid ülemäära uhmerda, veidi tekstuuri on parem kui ühtlane lämu.", "Lisada võib ka nt seesamiseemneid"]
+}
